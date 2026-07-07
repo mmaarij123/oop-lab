@@ -1,0 +1,30 @@
+#include <iostream>
+using namespace std;
+class Numbers {
+private:
+    int a, b, c;
+    int sum;
+    float average;
+public:
+    void input() {
+        cout << "Enter three values: ";
+        cin >> a >> b >> c;
+    }
+    void calculate() {
+        sum = a + b + c;
+        average = sum / 3.0;
+    }
+   void display() {
+        cout << "Sum = " << sum << endl;
+        cout << "Average = " << average << endl;
+    }
+};
+int main() {
+    Numbers obj;
+
+    obj.input();
+    obj.calculate();
+    obj.display();
+
+    return 0;
+}
